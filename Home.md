@@ -1,4 +1,7 @@
 Welcome to the consul-custom-role wiki!
+
+***
+
 Useful utility
 * [http://www.json2yaml.com/](http://www.json2yaml.com/)
 
