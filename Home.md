@@ -1,4 +1,7 @@
 Welcome to the consul-custom-role wiki!
+Useful utility
+* [http://www.json2yaml.com/](http://www.json2yaml.com/)
+
 
 [https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
 
